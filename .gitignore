@@ -1,0 +1,5 @@
+.env
+sql_data/
+*.mdf
+*.ldf
+*.bak       
