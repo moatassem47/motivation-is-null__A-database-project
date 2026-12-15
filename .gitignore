@@ -4,3 +4,4 @@ sql_data/
 *.ldf
 *.bak       
 .vscode
+USE master;.sql
