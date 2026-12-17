@@ -5,6 +5,7 @@ services:
     environment:
       ACCEPT_EULA: "Y"
       MSSQL_SA_PASSWORD: ${MSSQL_SA_PASSWORD}
+      MSSQL_PID: Developer
     ports:
       - "1433:1433"
     mem_limit: 2g
