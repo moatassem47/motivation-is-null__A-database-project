@@ -6,7 +6,7 @@ CREATE TABLE Address(
     city VARCHAR(255),
     state VARCHAR(255),
     postal_code VARCHAR (255),
-    country VARCHAR (255),
+    country VARCHAR (255)
 );
 CREATE TABLE Warehouse(
     warehouse_id INT PRIMARY KEY,
@@ -34,7 +34,7 @@ CREATE TABLE User_Account(
 CREATE TABLE Role(
     role_id INT PRIMARY KEY,
     role_name VARCHAR(255) UNIQUE,
-    role_description VARCHAR(500),
+    role_description VARCHAR(500)
 );
 CREATE TABLE Permission(
     permission_id INT PRIMARY KEY,
@@ -137,8 +137,8 @@ CREATE TABLE Product_Supplier (
     product_id INT NOT NULL FOREIGN KEY  REFERENCES Product(product_id) ,
     supplier_id INT NOT NULL  FOREIGN KEY  REFERENCES Supplier(supplier_id) ,
     supplier_sku VARCHAR(100),
-    lead_time_days INT,
-    PRIMARY KEY (product_id, supplier_id),
+    lead_time_days INT
+    PRIMARY KEY (product_id, supplier_id)
 );
 
 CREATE TABLE Inventory_Stock (
