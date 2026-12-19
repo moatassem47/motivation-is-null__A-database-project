@@ -5,3 +5,4 @@ sql_data/
 *.bak       
 .vscode
 USE master;.sql
+node_modules
